@@ -1,0 +1,99 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-30T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "f4c37adcf8762c83aca25683fc48cc2823a74d6c",
+    "generation_method": "hierarchical"
+  },
+  "ho8ccf-a1qpa4": {
+    "summary": "Chapter 16 answers the objection that grounding Scripture's authority in the Church makes faith rest on human testimony rather than on infused faith. Hosius grants that the Gospel is believed only as the voice of God speaking within, since faith is God's gift and revelation comes from the Father, not flesh and blood. But God speaks in many ways, and now through the Holy Spirit in the Church: when we believe Scripture on the Church's authority, it is the Spirit speaking through her who teaches us that Matthew's Gospel is God's voice and Nicodemus' is man's. Since all authority of Scripture and Church comes from the Spirit, they are equal and confer authority on each other in different respects: the Church identifies the canon, Scripture attests that the Spirit guides the Church. Suárez cites this chapter for the view that faith in the Gospel rests on God revealing within, not on human testimony, the Church's proposal being the Spirit's voice.",
+    "claims": [
+      "The Gospel is believed as the voice of God speaking within, not as human testimony.",
+      "The Holy Spirit speaks through the Church in identifying Scripture.",
+      "Scripture and Church have equal authority from the same Spirit and confirm each other."
+    ],
+    "concepts": [
+      "vox Dei intus loquentis",
+      "fides infusa",
+      "resolutio fidei",
+      "Spiritus Sanctus in Ecclesia",
+      "canon Scripturae",
+      "auctoritas Ecclesiae"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "ho8ccf-a1qpa4-d1e104",
+        "ho8ccf-a1qpa4-d1e115",
+        "ho8ccf-a1qpa4-d1e129"
+      ]
+    }
+  },
+  "ho8ccf-a1qpa4-d1e104": {
+    "summary": "The chapter title transcribed as a paragraph, duplicating the encoded head: 'Chapter 16. That we believe the Gospel not as the testimony of a man, but as the voice of God speaking within.'",
+    "claims": [],
+    "concepts": [
+      "vox Dei intus loquentis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1qpa4-Hd1e101"
+      ]
+    }
+  },
+  "ho8ccf-a1qpa4-d1e115": {
+    "summary": "An objection to the preceding chapter: then you bid me believe the Gospel as the testimony of a man, not as the voice of God speaking within, and receive God's word by human tradition rather than by faith infused from above?",
+    "claims": [
+      "Objection: grounding Scripture's authority in the Church would make faith rest on human tradition rather than infused faith."
+    ],
+    "concepts": [
+      "fides infusa",
+      "traditio humana",
+      "testimonium humanum",
+      "resolutio fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1p8q5-d1e238",
+        "ho8ccf-a1qpa4-d1e129"
+      ]
+    }
+  },
+  "ho8ccf-a1qpa4-d1e129": {
+    "summary": "The objector continues that Paul teaches the opposite ('saved by grace through faith, and that not of yourselves, it is the gift of God'), as does Christ to Peter ('flesh and blood has not revealed this to you but my Father') and Paul in receiving the Gospel by revelation, not from man. Hosius gladly grants that the Gospels are to be received as words of God teaching and revealing within, and believed only because of God's voice speaking within. But God has spoken in many ways: through prophets, angels, his incarnate Son, the apostles, and now through the Holy Spirit in the Church ('it is not you who speak but the Spirit of your Father'). So when we profess to believe on the Church's authority that a Scripture is revealed by God, we mean that the Holy Spirit, who teaches the Church and speaks through her mouth, teaches us that what Matthew wrote is the voice not of man but of God speaking within, and what Nicodemus wrote is man's voice. All authority of Scripture and Church comes from the Holy Spirit, source of all truth, so their authority is equal: Scripture receives authority from the Church insofar as she makes known which Scripture is canonical; the Church from Scripture insofar as it testifies that the Spirit teaches her all truth, never abandons her, that hell's gates will not prevail, that she is pillar and ground of truth, and that whoever does not hear her is a heathen. The text ends without a full stop.",
+    "claims": [
+      "Faith is a gift of God, and the Gospel is believed as God's voice speaking within, not as human testimony.",
+      "God speaks now through the Holy Spirit in the Church.",
+      "Believing Scripture on the Church's authority means the Spirit in the Church teaches which writings are God's word.",
+      "All authority of Scripture and Church derives from the Holy Spirit, so they are of equal authority.",
+      "Scripture and Church confer authority on each other in different respects: the Church identifies the canon, Scripture attests the Church's guidance by the Spirit."
+    ],
+    "concepts": [
+      "vox Dei intus loquentis",
+      "fides infusa",
+      "revelatio",
+      "Spiritus Sanctus in Ecclesia",
+      "canon Scripturae",
+      "auctoritas Ecclesiae",
+      "auctoritas Scripturae",
+      "resolutio fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1qpa4-d1e115",
+        "ho8ccf-a1p8q5-d1e238",
+        "szthvi-a07691-d1e14052",
+        "szthvi-a07691-d1e18028"
+      ]
+    }
+  }
+}

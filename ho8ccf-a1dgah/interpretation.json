@@ -1,0 +1,144 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-30T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "f4c37adcf8762c83aca25683fc48cc2823a74d6c",
+    "generation_method": "hierarchical"
+  },
+  "ho8ccf-a1dgah": {
+    "summary": "Chapter 3 shows that the Church impresses the faith in the mediator on believers not only through Scripture and preaching but through the liturgical year, signs, images and ceremonies, beginning with the incarnation. Advent represents the patriarchs' longing for the Saviour and prepares the faithful by dawn Masses and fasting; Christmas is celebrated with midnight worship, domestic rejoicing and almsgiving in imitation of God's liberality; and further feasts (circumcision, Epiphany, presentation) commemorate events beyond the Creed. The chapter implicitly defends Catholic ceremonies as vehicles of the faith against Protestant reliance on Scripture alone.",
+    "claims": [
+      "The Church transmits the faith through liturgical observances as well as through Scripture and preaching.",
+      "The liturgical year keeps the saving mysteries in the memory of the faithful.",
+      "Advent and Christmas impress the incarnation on believers."
+    ],
+    "concepts": [
+      "traditio",
+      "annus liturgicus",
+      "caeremoniae",
+      "incarnatio",
+      "Adventus",
+      "Nativitas",
+      "memoria fidei"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "ho8ccf-a1dgah-d1e104",
+        "ho8ccf-a1dgah-d1e124",
+        "ho8ccf-a1dgah-d1e143",
+        "ho8ccf-a1dgah-d1e155",
+        "ho8ccf-a1dgah-d1e244"
+      ]
+    }
+  },
+  "ho8ccf-a1dgah-d1e104": {
+    "summary": "The chapter title transcribed as a paragraph, duplicating the encoded head: 'That the Church has sought to impress everything pertaining to faith in the mediator on the minds of the faithful not only by writings and sermons, but by the observance of certain days, signs, images, dress, gesture and various ceremonies; and first on the year divided into seasons, and on the benefit of Christ's incarnation.'",
+    "claims": [],
+    "concepts": [
+      "caeremoniae",
+      "annus liturgicus",
+      "incarnatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1dgah-Hd1e101"
+      ]
+    }
+  },
+  "ho8ccf-a1dgah-d1e124": {
+    "summary": "Hosius admires the care of Mother Church, which, not content to hand down in writing or by word what must be believed for salvation, has pursued every way to make it clear and manifest to all.",
+    "claims": [
+      "The Church transmits saving truths not only by Scripture and preaching but by other means that make them manifest."
+    ],
+    "concepts": [
+      "Ecclesia mater",
+      "traditio",
+      "scriptum et verbum",
+      "catechesis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1dgah-d1e104",
+        "ho8ccf-a1dgah-d1e143"
+      ]
+    }
+  },
+  "ho8ccf-a1dgah-d1e143": {
+    "summary": "The Church therefore divided the whole year so as to institute fixed days by which we are reminded of what we must believe to be saved, so that it can never slip from memory.",
+    "claims": [
+      "The liturgical year is ordered to keep the articles of faith in memory."
+    ],
+    "concepts": [
+      "annus liturgicus",
+      "memoria fidei",
+      "festa"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1dgah-d1e124",
+        "ho8ccf-a1dgah-d1e155"
+      ]
+    }
+  },
+  "ho8ccf-a1dgah-d1e155": {
+    "summary": "Since the incarnation holds first place among the things believed, the Church has her children prepare over three weeks and more (Advent) to receive their mediator with due honour. Advent represents the longing of the holy fathers sitting in darkness, who cried 'Rorate caeli', words sung at first Vespers of the first Sunday and daily at the Mass of the Virgin, to which people rise at dawn as watchers; the more fervent fast throughout to be ready. When Christmas comes, the joy is immense that the one who frees us from slavery to the devil has come: people rise at midnight, when the Gospel says he was born, run to see and embrace him, and after the solemnities the rejoicing spreads to homes, where even small children sing 'a child is born to us'. The paragraph runs on without a full stop into the next.",
+    "claims": [
+      "The incarnation is first among the articles the Church impresses through the liturgical year.",
+      "Advent re-enacts the longing of the Old Testament fathers for the Saviour.",
+      "Advent observances such as dawn Masses and fasting prepare the faithful to receive Christ.",
+      "Christmas celebrates liberation from bondage to the devil."
+    ],
+    "concepts": [
+      "Adventus",
+      "Nativitas",
+      "incarnatio",
+      "exspectatio patrum",
+      "ieiunium",
+      "liturgia",
+      "redemptio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1dgah-d1e143",
+        "ho8ccf-a1dgah-d1e244",
+        "ho8ccf-a1cmwn-d1e215"
+      ]
+    }
+  },
+  "ho8ccf-a1dgah-d1e244": {
+    "summary": "Continuing the previous paragraph: people run through streets announcing the great joy that a Saviour is born; and since the Father's liberality appeared then in sending his Son to destroy our death and restore life, the rich invite the poor to imitate that generous patron and Father by relieving the needy. So Mother Church has fixed in her children's hearts the Creed's first article on Christ's birth, and added events not in the Creed: the circumcision on the eighth day, the adoration of the Magi four days later, and the presentation in the temple on the fortieth day.",
+    "claims": [
+      "Christmas observances include imitating God's liberality through almsgiving.",
+      "The liturgical year impresses both the articles of the Creed and other events of Christ's life on the faithful."
+    ],
+    "concepts": [
+      "Nativitas",
+      "eleemosyna",
+      "liberalitas Dei",
+      "symbolum",
+      "Circumcisio",
+      "Epiphania",
+      "Purificatio",
+      "traditio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1dgah-d1e155"
+      ]
+    }
+  }
+}

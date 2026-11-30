@@ -1,0 +1,98 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-30T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "f4c37adcf8762c83aca25683fc48cc2823a74d6c",
+    "generation_method": "hierarchical"
+  },
+  "ho8ccf-a1b0yl": {
+    "summary": "Chapter 1 of Hosius' Confessio presents faith as the foundation of the Christian religion, the door and way to life, without which no one can please or invoke God; hence the Christian's first word is 'Credo'. The content of this faith is summed up as Christ crucified: fallen humanity is freed only through the one mediator, whose obedience unto the cross undoes Adam's disobedience and reconciles us to the Father. Belief with the heart suffices for justice and confession with the mouth for salvation, and Hosius, following Paul, sets this simple faith against sophistical disputes.",
+    "claims": [
+      "Faith is the necessary foundation of Christian religion.",
+      "The sum of faith is Christ crucified as sole mediator.",
+      "Simple faith in Christ, not disputation, characterizes the Christian."
+    ],
+    "concepts": [
+      "fides fundamentum",
+      "Christus crucifixus",
+      "mediator",
+      "redemptio",
+      "simplicitas fidei"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "ho8ccf-a1b0yl-d1e104",
+        "ho8ccf-a1b0yl-d1e117",
+        "ho8ccf-a1b0yl-d1e162"
+      ]
+    }
+  },
+  "ho8ccf-a1b0yl-d1e104": {
+    "summary": "The chapter title transcribed as a paragraph, duplicating the encoded head: 'That faith is the foundation of the Christian religion. Chapter one.'",
+    "claims": [],
+    "concepts": [
+      "fides fundamentum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1b0yl-Hd1e101"
+      ]
+    }
+  },
+  "ho8ccf-a1b0yl-d1e117": {
+    "summary": "Hosius opens the Confessio by endorsing those who call faith the foundation of the Christian religion and doctrine, the door and way to life, and the return from corruption to immortality. Through faith we have access to the Father, author of life; whoever approaches God must believe (Heb 11:6), and one cannot invoke him in whom one has not believed (Rom 10:14). Faith is therefore necessary first of all; without it prayer and speech to God are vain ('I believed, therefore I spoke'). So the first word of one who professes to be a Christian is 'Credo', and Christians are called not wise men or philosophers but faithful.",
+    "claims": [
+      "Faith is the foundation of the Christian religion and the way to eternal life.",
+      "Without faith it is impossible to please God or to pray to him fruitfully.",
+      "The first word of the Christian is 'I believe'; Christians are named the faithful, not philosophers."
+    ],
+    "concepts": [
+      "fides fundamentum",
+      "accessus ad Deum",
+      "invocatio",
+      "necessitas fidei",
+      "fideles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1b0yl-d1e162"
+      ]
+    }
+  },
+  "ho8ccf-a1b0yl-d1e162": {
+    "summary": "What must we believe? Nothing but Jesus Christ and him crucified. The sum of our faith is that we, made children of wrath and liable to eternal death through our first parents' fault, could not and cannot be freed except through the one mediator, Christ Jesus, who gave himself as ransom for all, is the propitiation for the sins of the whole world, washed us in his blood and reconciled us to the Father: as by one man's disobedience many were made sinners, so by one man's obedience, unto the death of the cross, many are made just. Believing this with the heart suffices for justice; confessing it with the mouth obtains salvation (Rom 10:10). Paul gloried in knowing only Christ crucified, not in syllogisms and sophisms, and shunned those who dote on questions and disputes over words, which breed envy and strife, since the Lord's servant must be gentle and teachable (2 Tim 2).",
+    "claims": [
+      "The sum of Christian faith is Christ crucified as sole mediator and redeemer.",
+      "Fallen humanity can be freed from sin and death only through Christ.",
+      "Christ's obedience unto death reverses Adam's disobedience and makes many just.",
+      "Believing with the heart suffices for justice and confessing with the mouth for salvation.",
+      "Christian teaching should avoid sophistical disputes over words."
+    ],
+    "concepts": [
+      "Christus crucifixus",
+      "mediator",
+      "redemptio",
+      "peccatum originale",
+      "obedientia Christi",
+      "reconciliatio",
+      "confessio oris",
+      "simplicitas fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1b0yl-d1e117",
+        "ho8ccf-a1cmwn-d1e115"
+      ]
+    }
+  }
+}

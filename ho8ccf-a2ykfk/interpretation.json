@@ -1,0 +1,193 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-30T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "f4c37adcf8762c83aca25683fc48cc2823a74d6c",
+    "generation_method": "hierarchical"
+  },
+  "ho8ccf-a2ykfk": {
+    "summary": "Chapter 61, opening the Confessio's second tome (a running title for which is transcribed as a paragraph), argues that our justice is not faith alone. The view was condemned long ago in the Anomoeans Aetius and Eunomius and in those of apostolic times who misread Paul. The Reformers quote Ephesians 2:8-9 but omit 2:10, 'created in Christ Jesus in good works', which Augustine reads as excluding works from ourselves, not works God forms in us. Good life and eternal life are both grace, eternal life as reward for justice; Paul excludes from justification only works done outside faith, which cannot merit first grace, while the justified must keep grace by laborious works. The catholic epistles were written against the misreading; justifying faith is faith working through love, faith without charity is nothing, and grave sinners do not inherit the kingdom.",
+    "claims": [
+      "Justice does not consist in faith alone.",
+      "Paul excludes works done before faith as merits of first grace, not the good works of the justified.",
+      "Justifying faith is faith working through love.",
+      "Grave sinners are excluded from the kingdom whatever their faith."
+    ],
+    "concepts": [
+      "sola fides",
+      "iustitia",
+      "bona opera",
+      "prima gratia",
+      "meritum",
+      "fides quae per caritatem operatur",
+      "Anomoei"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "ho8ccf-a2ykfk-d1e104",
+        "ho8ccf-a2ykfk-d1e117",
+        "ho8ccf-a2ykfk-d1e124",
+        "ho8ccf-a2ykfk-d1e230",
+        "ho8ccf-a2ykfk-d1e274",
+        "ho8ccf-a2ykfk-d1e341",
+        "ho8ccf-a2ykfk-d1e417"
+      ]
+    }
+  },
+  "ho8ccf-a2ykfk-d1e104": {
+    "summary": "A running title for the second tome ('Second volume of the Catholic Confession of the ecclesiastical leaders of the Kingdom of Poland') transcribed as a paragraph at the start of this chapter. It is not part of chapter 61's argument; it marks the opening of the Confessio's second part in the printed edition.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a2ykfk-d1e117"
+      ]
+    }
+  },
+  "ho8ccf-a2ykfk-d1e117": {
+    "summary": "The chapter title transcribed as a paragraph: 'That our justice is not faith alone. Chapter XI.' The numeral XI differs from the encoded head (Caput 61); chapters 63 and 64 likewise read XIII and XIIII (though chapter 62 reads LXII), so the print apparently numbers some chapters within the second tome (61 = tome II, ch. 11).",
+    "claims": [],
+    "concepts": [
+      "iustitia",
+      "sola fides"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a2ykfk-Hd1e101"
+      ]
+    }
+  },
+  "ho8ccf-a2ykfk-d1e124": {
+    "summary": "The opinion that the justice by which Christ, made our justice, is rightly worshipped consists in faith alone was long ago rejected by the Catholic Church. About 1200 years before, the Anomoean heretics Aetius and Eunomius taught that God requires only that we know him, claimed to know his nature better than themselves, and held that whoever embraced their faith suffered no harm from any crimes, however grave and continued (Epiphanius, Augustine). Even earlier, in the apostles' time, as Augustine reports, some misread 'man is justified by faith without works of the law' as meaning faith suffices even for one who lives badly, a sense Paul never intended: he meant that one is justified by faith even if no works of the law preceded. The Reformers applaud Eph 2:8-9 ('by grace you are saved through faith... not of works'), but, as Cyprian says of corrupters of the Gospel, they cut the sense of a single chapter, here quoting the first part and passing over what follows. Paul, Augustine notes, foresaw both that men might think good works unnecessary for believers, as the Reformers do in endlessly chanting 'not of ourselves, not of works', and that men might exalt themselves over good works as if sufficient of themselves.",
+    "claims": [
+      "Justification by faith alone was rejected long ago by the Church.",
+      "The Anomoeans Aetius and Eunomius held that faith without good conduct suffices, a forerunner of the Reformers' view.",
+      "Paul's 'without works of the law' means justification without preceding works, not without good works at all.",
+      "The Reformers quote Ephesians 2:8-9 selectively, omitting what follows."
+    ],
+    "concepts": [
+      "sola fides",
+      "iustitia",
+      "Anomoei",
+      "Eunomius",
+      "opera legis",
+      "interpretatio Pauli",
+      "bona opera"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a2ykfk-d1e230",
+        "dds8ng-a2kzq5-d1e281",
+        "dds8ng-a33tu1-d1e1004"
+      ]
+    }
+  },
+  "ho8ccf-a2ykfk-d1e230": {
+    "summary": "So Paul adds immediately what they pass over: 'we are his workmanship, created in Christ Jesus in good works, which God prepared that we should walk in them' (Eph 2:10). Augustine (De gratia et libero arbitrio 8) explains: 'not of works' means not of works as if yours from yourself, but works in which God has formed and created you, not by the creation that made us men but by the new creation ('create a clean heart in me'; 'if anyone is in Christ he is a new creature'). We are formed and created in good works that God, not we, prepared for us to walk in.",
+    "claims": [
+      "Ephesians 2:10 shows that good works are part of the new creation in Christ.",
+      "Paul excludes works as from ourselves, not works God works in us.",
+      "The good works of the justified are prepared and formed by God."
+    ],
+    "concepts": [
+      "nova creatura",
+      "bona opera",
+      "gratia",
+      "opera ex nobis",
+      "Augustinus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a2ykfk-d1e124",
+        "ho8ccf-a2ykfk-d1e274"
+      ]
+    }
+  },
+  "ho8ccf-a2ykfk-d1e274": {
+    "summary": "Continuing Augustine: our good life is nothing but God's grace, and eternal life given for a good life is also grace, given freely because that to which it is given was given freely; but it is grace for grace, as reward for justice, since God renders to each according to his works. From this, Hosius says, it is clear which works Paul excluded from justification: those done outside faith, which, though they may seem to dispose somewhat for justifying grace, cannot merit first grace, since without faith it is impossible to please God; grace is called grace because it is given freely without preceding merits ('if by grace, then not of works', Rom 11:6). So no merits preceded, only God's benefits. Faustus says the same of Ephesians: the first calling is the compendium of faith, while the grace that follows imposes on the redeemed, washed and renewed the diligence of work and laborious service, so that what we received without labour we keep with labour and God's help; distinguish calling from consummation: faith is expected of infants, works with faith of the mature, God increasing zeal and helping daily.",
+    "claims": [
+      "Both a good life and eternal life are God's grace, eternal life being grace given as reward for justice.",
+      "Paul excludes from justification works done outside faith, which cannot merit first grace.",
+      "First grace is given freely without preceding merits.",
+      "After justification, the redeemed must keep grace by laborious good works with God's help."
+    ],
+    "concepts": [
+      "gratia pro gratia",
+      "meritum",
+      "prima gratia",
+      "opera extra fidem",
+      "vita aeterna merces",
+      "vocatio et consummatio",
+      "cooperatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a2ykfk-d1e230",
+        "ho8ccf-a2ykfk-d1e341"
+      ]
+    }
+  },
+  "ho8ccf-a2ykfk-d1e341": {
+    "summary": "Augustine thus interpreted Paul as excluding not the works God prepared for us after creating a clean heart in us, but those done before putting off the old man; and he thinks Peter, John, James and Jude wrote their epistles to refute those who thought Paul rejected all good works, and that Peter's warning about hard passages in Paul twisted by the unstable refers to this very passage on justice by faith. Paul's own words clearly oppose the error that good works do nothing for justice or salvation: we must suffer with him to be glorified with him, die with him to live, endure to reign, and none is crowned unless he competes lawfully. Paul declares in Galatians that he speaks not of any faith believing sins forgiven for Christ's sake, but of faith that works through love; faith alone, which many think suffices for justice and salvation, he says avails nothing ('if I have all faith so as to move mountains but have not charity, I am nothing'), and James agrees ('can faith save him?').",
+    "claims": [
+      "Paul excludes works done before conversion, not the good works of the justified.",
+      "The catholic epistles were written against misreadings of Paul on faith and works.",
+      "Paul's own teaching requires suffering, perseverance and struggle for glory.",
+      "Justifying faith is faith working through love, not belief that one's sins are forgiven.",
+      "Faith without charity avails nothing, as Paul and James both teach."
+    ],
+    "concepts": [
+      "opera praecedentia",
+      "bona opera",
+      "epistolae catholicae",
+      "fides quae per caritatem operatur",
+      "fides specialis",
+      "fides informis",
+      "Paulus et Iacobus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a2ykfk-d1e274",
+        "ho8ccf-a2ykfk-d1e417",
+        "dds8ng-a33tu1-d1e430"
+      ]
+    }
+  },
+  "ho8ccf-a2ykfk-d1e417": {
+    "summary": "So however much the Reformers please themselves and boast that faith alone brings justice and salvation, Catholics must hold as certain what the Holy Spirit says through his instrument Paul: 'Do not err: neither fornicators nor idolaters nor adulterers... nor thieves, nor the covetous, nor drunkards... shall possess the kingdom of God' (1 Cor 6:9-10).",
+    "claims": [
+      "Grave sinners do not inherit the kingdom of God, whatever their faith.",
+      "Faith alone does not bring salvation to those living in sin."
+    ],
+    "concepts": [
+      "sola fides",
+      "peccatum mortale",
+      "regnum Dei",
+      "salus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a2ykfk-d1e341",
+        "ho8ccf-a2zlo8-d1e113"
+      ]
+    }
+  }
+}

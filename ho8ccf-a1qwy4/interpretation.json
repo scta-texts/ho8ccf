@@ -1,0 +1,151 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-30T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "f4c37adcf8762c83aca25683fc48cc2823a74d6c",
+    "generation_method": "hierarchical"
+  },
+  "ho8ccf-a1qwy4": {
+    "summary": "Chapter 17 rejects the charge that Catholics make Scripture uncertain. Scripture, being inspired, is the most certain of all things, more certain than the senses, which is why the Church believes 'This is my body' against what the eyes report and against Zwinglian and Calvinist figurative readings. But a false sense can be drawn from certain Scripture: the Reformers, who call Scripture plain, have split into many sects over those three words, as Arius drew error from 'the Father is greater than I'. Like Arius demanding 'homoousios' in the Gospel, and Eutyches demanding two natures in Scripture, heretics appeal to Scripture alone against the Church. Hosius concludes that the sense of Scripture is certain in the Church and uncertain in private judgment, so interpreters must follow the Church's sense and consensus.",
+    "claims": [
+      "Scripture is supremely certain, more than sense experience.",
+      "Certain Scripture can be given false senses by private interpretation.",
+      "The Reformers' appeal to Scripture alone repeats that of ancient heretics.",
+      "The certain sense of Scripture is found in the Church's consensus."
+    ],
+    "concepts": [
+      "certitudo Scripturae",
+      "sensus Scripturae",
+      "sola Scriptura",
+      "spiritus privatus",
+      "consensus Ecclesiae",
+      "Eucharistia",
+      "haeresis"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "ho8ccf-a1qwy4-d1e104",
+        "ho8ccf-a1qwy4-d1e113",
+        "ho8ccf-a1qwy4-d1e132",
+        "ho8ccf-a1qwy4-d1e168",
+        "ho8ccf-a1qwy4-d1e223"
+      ]
+    }
+  },
+  "ho8ccf-a1qwy4-d1e104": {
+    "summary": "The chapter title transcribed as a paragraph, duplicating the encoded head: 'Chapter 17. That nothing is more certain than Scripture, and that a certain sense can be drawn from it.'",
+    "claims": [],
+    "concepts": [
+      "certitudo Scripturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1qwy4-Hd1e101"
+      ]
+    }
+  },
+  "ho8ccf-a1qwy4-d1e113": {
+    "summary": "Against the charge that Catholics make Scripture uncertain, Hosius says no Christian ever claimed nothing certain can be drawn from Scripture; the Church holds without doubt that nothing is more certain than Scripture, since it is divinely inspired and holy men spoke moved by the Holy Spirit (2 Pet 1:21).",
+    "claims": [
+      "The Church holds that nothing is more certain than Scripture.",
+      "Scripture is certain because it is divinely inspired."
+    ],
+    "concepts": [
+      "certitudo Scripturae",
+      "inspiratio",
+      "Spiritus Sanctus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1p8q5-d1e338",
+        "ho8ccf-a1qwy4-d1e132"
+      ]
+    }
+  },
+  "ho8ccf-a1qwy4-d1e132": {
+    "summary": "The Church is so persuaded that nothing is truer or more certain than Scripture that she judges what is heard, seen and touched less certain than what Scripture contains. So in the Eucharist the faithful trust not sight, taste or touch but the word of God, 'This is my body'; whatever Zwingli, Oecolampadius or Calvin say ('signifies my body', 'figure of my body'), the Church believes only Christ in the Gospel. She would sooner believe heaven and earth will pass than that any of his words could fail.",
+    "claims": [
+      "Scripture is more certain than sense experience.",
+      "In the Eucharist faith rests on Christ's words against the evidence of the senses.",
+      "The Church takes 'This is my body' literally against the Swiss Reformers' figurative readings."
+    ],
+    "concepts": [
+      "certitudo Scripturae",
+      "certitudo fidei",
+      "Eucharistia",
+      "praesentia realis",
+      "sensus",
+      "sacramentarii"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1qwy4-d1e113",
+        "ho8ccf-a1qwy4-d1e168"
+      ]
+    }
+  },
+  "ho8ccf-a1qwy4-d1e168": {
+    "summary": "Yet who would deny that a false sense can be drawn from Scripture, true and certain in itself? This has happened in our age with those very three words: though they claim Scripture is plain and open to all, as these words are clearer than light to one who captivates his intellect to Christ, a leading heresiologist of the day reports ten sects among the Zwinglians alone over them; not that the Church had not long drawn a certain sense from them, but some liked only their own singular understandings. Cyril says all heretics draw occasions of error from inspired Scripture, corrupting what the Spirit said rightly. Likewise from 'the Father is greater than I' the Church drew the certain sense that the Father is greater than Christ in the form of a servant but equal to him in the form of God; Arius was not satisfied and brought his own singular understanding, that the Father is greater in all respects.",
+    "claims": [
+      "A false sense can be drawn from Scripture though Scripture itself is certain.",
+      "The Reformers' claim that Scripture is plain is belied by their own divisions over 'This is my body'.",
+      "Heretics take occasion for error from Scripture by preferring singular interpretations.",
+      "The Church draws a certain sense from Scripture, as in 'the Father is greater than I'."
+    ],
+    "concepts": [
+      "sensus Scripturae",
+      "perspicuitas Scripturae",
+      "interpretatio singularis",
+      "haeresis",
+      "Arianismus",
+      "communicatio idiomatum",
+      "Eucharistia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1qwy4-d1e132",
+        "ho8ccf-a1qwy4-d1e223"
+      ]
+    }
+  },
+  "ho8ccf-a1qwy4-d1e223": {
+    "summary": "Arius rejected any explanation of how the Son is inferior and how equal as human tradition, always appealing to Scripture ('the word of the Lord, the Gospel!') and demanding that Athanasius show 'homoousios' in the Gospel, since nothing outside Scripture was to be received. So Eutyches at Chalcedon professed to search Scripture alone as firmer than the Fathers' expositions and asked where Scripture speaks of two natures; asked where it speaks of homoousios, he said he had not learned two natures from Scripture, and Mamas replied, nor homoousios from the Fathers who understood and expounded Scripture. So Scripture is not without certitude, but, as Hilary says, the form of faith is certain while for heretics every sense is uncertain: the sense of Scripture is certain in the Church, but less certain in a private man's understanding the more he relies on his own prudence, admires his own wit, separates himself and follows his own spirit rather than the Church's, bringing new meanings unheard of in the Church. God's word does not waver in the Church; but as Peter says of Paul's letters, the unlearned and unstable twist hard passages to their ruin. Arius' supposedly unanswerable texts, refuted by the Church's authority, teach not doubt but that in interpreting Scripture one must not trust one's own wit but follow the sense and consensus of the Church. The paragraph ends without a full stop.",
+    "claims": [
+      "Ancient heretics like Arius and Eutyches appealed to Scripture alone against the Church's interpretation.",
+      "Orthodox doctrine such as homoousios is not verbally in Scripture but is the Church's faithful exposition of it.",
+      "The sense of Scripture is certain within the Church but uncertain in private judgment.",
+      "Interpreters must follow the Church's sense and consensus, not their own wit."
+    ],
+    "concepts": [
+      "sola Scriptura",
+      "homoousios",
+      "Arianismus",
+      "Eutychianismus",
+      "sensus Ecclesiae",
+      "spiritus privatus",
+      "certitudo Scripturae",
+      "consensus Ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1qwy4-d1e168",
+        "ho8ccf-a1s587-d1e113",
+        "ho8ccf-a1nljv-d1e300"
+      ]
+    }
+  }
+}

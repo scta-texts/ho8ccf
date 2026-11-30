@@ -1,0 +1,128 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-30T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "f4c37adcf8762c83aca25683fc48cc2823a74d6c",
+    "generation_method": "hierarchical"
+  },
+  "ho8ccf-a1s587": {
+    "summary": "Chapter 18 denies that anyone may adapt Scripture to his own mind. Against the Lutherans' complaint that Catholics subordinate the word to the Church, Hosius argues that the Lutherans twist Scripture to their dogmas and prefer their spirit, which is human, to the whole Church's. Scripture must be understood by the Spirit who inspired it and who speaks through the Church, so interpreters should draw on clearer Scriptures, the Fathers and ancient tradition, in humility. Clement, Basil, Gregory Nazianzen and the other Fathers learned Scripture's sense from their predecessors by apostolic succession and refuted heretics, who sheltered under 'Scripture alone', with tradition; a long catalogue shows tradition used against every heresy from Valentinus to Abelard.",
+    "claims": [
+      "Private interpretation of Scripture is not lawful.",
+      "Scripture is rightly understood by the Spirit speaking through the Church, the Fathers and tradition.",
+      "Heretics have always appealed to Scripture alone, and the Fathers have answered with tradition."
+    ],
+    "concepts": [
+      "spiritus privatus",
+      "interpretatio Scripturae",
+      "traditio",
+      "successio apostolica",
+      "auctoritas Patrum",
+      "sola Scriptura",
+      "humilitas"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "ho8ccf-a1s587-d1e104",
+        "ho8ccf-a1s587-d1e113",
+        "ho8ccf-a1s587-d1e238",
+        "ho8ccf-a1s587-d1e323"
+      ]
+    }
+  },
+  "ho8ccf-a1s587-d1e104": {
+    "summary": "The chapter title transcribed as a paragraph, duplicating the encoded head: 'Chapter 18. That it is not lawful for each to accommodate Scripture to his own mind.'",
+    "claims": [],
+    "concepts": [
+      "interpretatio Scripturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1s587-Hd1e101"
+      ]
+    }
+  },
+  "ho8ccf-a1s587-d1e113": {
+    "summary": "The 'Martins' (Lutherans) will protest that Catholics adapt the word to the Church when the Church should be adapted to the word. Hosius replies that the real wrong is adapting the word to the Lutherans' sense and twisting Scripture to their dogmas, preferring their judgment to the whole Church's; Basil already complained that corrupters drag Scripture to their own will. No one may understand Scripture by his own spirit or human sense, since it wishes to be read and understood by the Spirit by which it was written; the Lutherans' spirit is human, so Scripture must be held in the sense the Church has held for so many centuries. Let the Lutherans, Anabaptists, sacramentarians and Schwärmer boast of the spirit; Hosius grants sadly that they have a spirit, but the kind one of them admits to having shared more than a bushel of salt with. The Church certainly has the Holy Spirit promised and sent, so following her mind is following not man's but God's, interpreting God's word by God speaking through the Church. All should strive to understand Scripture by the Spirit that wrote it, but not by despising the Fathers' interpretations and councils' definitions, as heretics always do, and leaning on their own prudence. The Spirit of truth, a spirit of humility, charity, unity and peace, does not suggest rejecting the Fathers nor clinging to human commentaries in place of Scripture, but learning Scripture's sense from clearer Scriptures, holy interpreters and ancient traditions. So the interpreter must above all not be wise in his own eyes (Rom 12:16; Isa 5:21); the Spirit rests only on the humble.",
+    "claims": [
+      "The Lutherans twist Scripture to their own dogmas and prefer their judgment to the whole Church's.",
+      "Scripture must be understood by the Spirit who inspired it, who speaks through the Church.",
+      "The Reformers' spirit is human or worse, not the Holy Spirit.",
+      "Interpretation must draw on clearer Scriptures, the Fathers and ancient tradition, not private prudence.",
+      "Humility is required for right understanding of Scripture."
+    ],
+    "concepts": [
+      "spiritus privatus",
+      "Spiritus Sanctus in Ecclesia",
+      "interpretatio Scripturae",
+      "auctoritas Patrum",
+      "concilia",
+      "traditio",
+      "humilitas",
+      "Schwärmer"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1qwy4-d1e223",
+        "ho8ccf-a1s587-d1e238"
+      ]
+    }
+  },
+  "ho8ccf-a1s587-d1e238": {
+    "summary": "Hence Clement, Peter's successor, warns that God's law must not be read or taught by one's own understanding, since many things in Scripture can be drawn to whatever sense one presumes; its understanding must be learned from one who keeps it as truly handed down from the ancestors. Gregory Nazianzen and Basil, as Rufinus reports, set aside secular books for Scripture alone yet followed its sense not by their own presumption but by the writings and authority of their predecessors, who had received the rule of understanding by apostolic succession. The other Fathers did the same against heretics, who sheltered under Scripture alone as the hinge of their disputation, not to confirm truth but to cover error: the Fathers received Scripture reverently but refuted heretical senses with the interpretations of their predecessors and with Church tradition. It was not enough to believe Scripture true, saving and divine; Jews and most heretics believe that too, the latter even crying 'search the Scriptures' against Catholics, as Tertullian's Prescription shows. The paragraph ends with a colon, continuing into the next.",
+    "claims": [
+      "Scripture's understanding must be learned from those who received it by tradition and apostolic succession.",
+      "Even the greatest Fathers interpreted Scripture through their predecessors' authority.",
+      "Heretics appeal to Scripture alone as a cover for error.",
+      "Believing Scripture to be divine and true is not enough, since Jews and heretics do so too."
+    ],
+    "concepts": [
+      "traditio",
+      "successio apostolica",
+      "regula intelligendi",
+      "auctoritas Patrum",
+      "sola Scriptura",
+      "haeresis",
+      "praescriptio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1s587-d1e113",
+        "ho8ccf-a1s587-d1e323"
+      ]
+    }
+  },
+  "ho8ccf-a1s587-d1e323": {
+    "summary": "This never seemed enough to the orthodox: they judged it necessary to captivate one's intellect to faith and believe Scripture true not according to one's own presumed sense, still less the adulterated interpretations of separatists, but as expounded by the ancient tradition of the Church, the chief weapon the Fathers used against the heretics of their times. Hosius lists its use: Irenaeus against Valentinus, Tertullian against Marcion, Origen against Celsus, Nicaea against Arius, Basil against Eunomius, Jerome against Vigilantius, Jovinian and the Luciferians, Cyril against Nestorius, Proclus to the Armenians, Theodoret's Eranistes, Augustine against the Donatists and Julian, Popes Leo, Gelasius and John against Eutyches and Nestorius, the sixth council against the Monothelites, the seventh against the iconoclasts, Bede on the lunar computus, Peter the Venerable against the Henricians and Petrobrusians, Bernard against Abelard, Euthymius, and the Fathers down to the present.",
+    "claims": [
+      "Scripture must be believed as expounded by the Church's ancient tradition.",
+      "Appeal to tradition has been the Church's chief weapon against heresy in every age."
+    ],
+    "concepts": [
+      "traditio",
+      "captivatio intellectus",
+      "interpretatio Scripturae",
+      "haeresis",
+      "concilia",
+      "auctoritas Patrum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1s587-d1e238",
+        "ho8ccf-a1slx0-d1e115"
+      ]
+    }
+  }
+}

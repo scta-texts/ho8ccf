@@ -1,0 +1,61 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-30T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "scta-interpretation-ancestors-v1",
+    "source_commit": "f4c37adcf8762c83aca25683fc48cc2823a74d6c",
+    "generation_method": "hierarchical",
+    "scope": "Partial whole-work entry for Hosius' Confessio catholicae fidei christiana, built from the 13 interpreted chapters (1-3, 14-19, 61-64). The EDF has no intermediate divisions.",
+    "source_structure": "/scta-projectfiles/ho8ccf.xml",
+    "structure_commit": "1759c32c2572fe2623aa9ed41527c99399777fba"
+  },
+  "ho8ccf": {
+    "summary": "Stanislaus Hosius' Confessio catholicae fidei christiana, a confession of Catholic faith issued for the Polish Church against the Reformers. This summary rests only on 13 of its 93 chapters (1-3, 14-19, 61-64) and does not cover the remaining treatment of the Creed, sacraments, worship and other articles. The covered chapters fall under four themes. Faith as foundation (chs. 1-3): faith is the foundation of the Christian religion and its sum is Christ crucified, the sole mediator; faith in a mediator has been necessary since the fall, implicit for most before Christ and explicit for all after him, though the simple need not grasp Trinitarian distinctions; the Church impresses this faith through the liturgical year and ceremonies as well as Scripture and preaching. The rule of faith (ch. 14): 'I believe the holy Catholic Church' implicitly contains all that is necessary, for the Church, governed by the Holy Spirit, cannot err; heretics are marked chiefly by not believing the Church, and the simple may believe the rest implicitly. Scripture and Church (chs. 15-19): the Church and tradition preceded Scripture, whose canon is known only through the Church; we believe the Gospel not as human testimony but as the voice of God speaking within, the Spirit speaking through the Church identifying Scripture, so that Scripture and Church have equal authority from the same Spirit; Scripture is supremely certain but its sense is certain only within the Church, private interpretation being the mark of heretics from Arius on, and the consensus of the Fathers is God's voice even if individuals erred. Faith, hope and charity (chs. 61-64): justice is not faith alone, Paul excluding only works before faith as merits; faith is lost not by every mortal sin but only by heresy, dead faith keeping its essence; faith is really distinct from hope and charity, there being no separate 'faith of miracles'; and faith profits only with hope and charity, Christ being lawgiver as well as redeemer. Chapters 61-64 closely parallel Soto's De natura et gratia II c.7, and Suárez cites chapter 16 for faith resting on God speaking within rather than on human testimony.",
+    "claims": [
+      "Faith in Christ the mediator is the necessary foundation of salvation.",
+      "Belief in the Church, which cannot err, implicitly contains the whole faith.",
+      "The Church precedes Scripture and establishes its canon; both have equal authority from the Holy Spirit.",
+      "The Gospel is believed as God's voice speaking within, through the Church, not as human testimony.",
+      "Scripture must be interpreted according to the Church's consensus, not private spirit.",
+      "Faith alone does not justify; faith without charity is true but profits nothing."
+    ],
+    "concepts": [
+      "fides fundamentum",
+      "fides mediatoris",
+      "fides implicita",
+      "articulus de Ecclesia",
+      "infallibilitas Ecclesiae",
+      "Scriptura et Ecclesia",
+      "canon Scripturae",
+      "vox Dei intus loquentis",
+      "spiritus privatus",
+      "consensus Patrum",
+      "sola fides",
+      "fides informis",
+      "virtutes theologicae"
+    ],
+    "_metadata": {
+      "level": "work",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "ho8ccf-a1b0yl",
+        "ho8ccf-a1cmwn",
+        "ho8ccf-a1dgah",
+        "ho8ccf-a1nljv",
+        "ho8ccf-a1p8q5",
+        "ho8ccf-a1qpa4",
+        "ho8ccf-a1qwy4",
+        "ho8ccf-a1s587",
+        "ho8ccf-a1slx0",
+        "ho8ccf-a2ykfk",
+        "ho8ccf-a2zlo8",
+        "ho8ccf-a30cmz",
+        "ho8ccf-a320pa"
+      ],
+      "partial": true,
+      "coverage": "13 of 93 direct children have interpretations",
+      "source_structure": "/scta-projectfiles/ho8ccf.xml"
+    }
+  }
+}

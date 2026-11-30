@@ -1,0 +1,147 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-30T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "f4c37adcf8762c83aca25683fc48cc2823a74d6c",
+    "generation_method": "hierarchical"
+  },
+  "ho8ccf-a1slx0": {
+    "summary": "Chapter 19 answers the Lutheran objection that the Fathers erred (Cyprian, Origen, Tertullian) and so their interpretation does not bind. Hosius turns it around: Cyprian erred on rebaptism by departing from Roman custom and interpreting Scripture by his own sense, as Stephen, Vincent of Lérins and Augustine show; Origen and Tertullian erred by trusting their wit against tradition. The lesson is not to follow any individual against the Church's consensus, however much Scripture he cites. Only canonical Scripture is inerrant; individual Fathers carry weight through Scripture or reason the Church has approved, but where Fathers of all regions and ages agree, as on infant baptism, the Mass, the real presence, invocation of saints, prayer for the dead, fasting, celibacy and vows, their consensus is God's voice. Scripture and Church thus have equal authority from the same Spirit.",
+    "claims": [
+      "Individual Fathers can err, but their universal consensus cannot.",
+      "Errors of Fathers came from preferring private sense to the Church's.",
+      "The consensus of the Fathers across times and places is the voice of God.",
+      "Scripture and Church have equal authority from the Holy Spirit."
+    ],
+    "concepts": [
+      "consensus Patrum",
+      "errores Patrum",
+      "rebaptisatio",
+      "canon Vincentianus",
+      "novitas",
+      "vox Dei",
+      "auctoritas Ecclesiae"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "ho8ccf-a1slx0-d1e104",
+        "ho8ccf-a1slx0-d1e115",
+        "ho8ccf-a1slx0-d1e129",
+        "ho8ccf-a1slx0-d1e169",
+        "ho8ccf-a1slx0-d1e413"
+      ]
+    }
+  },
+  "ho8ccf-a1slx0-d1e104": {
+    "summary": "The chapter title transcribed as a paragraph, duplicating the encoded head: 'Chapter 19. That the consensus of the Fathers in interpreting Scripture is not to be abandoned because one of them sometimes erred.'",
+    "claims": [],
+    "concepts": [
+      "consensus Patrum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1slx0-Hd1e101"
+      ]
+    }
+  },
+  "ho8ccf-a1slx0-d1e115": {
+    "summary": "The Lutherans object that the holy Fathers were men and could err, and some did: the errors of Cyprian, Origen and Tertullian are cited.",
+    "claims": [
+      "Objection: the Fathers could err and some did, so their interpretation is not binding."
+    ],
+    "concepts": [
+      "auctoritas Patrum",
+      "errores Patrum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1s587-d1e323",
+        "ho8ccf-a1slx0-d1e129"
+      ]
+    }
+  },
+  "ho8ccf-a1slx0-d1e129": {
+    "summary": "This strengthens rather than weakens the Catholic case. Cyprian erred only because he thought otherwise than the custom of the Roman Church, so that Pope Stephen rightly opposed him, decreeing that nothing be innovated and tradition be kept, since piety requires that what the fathers received in faith be handed on in faith to their children, following religion where it leads, keeping the deposit and avoiding profane novelties. So, by Stephen, antiquity was kept and novelty rejected.",
+    "claims": [
+      "Cyprian's error came from departing from the custom of the Roman Church.",
+      "Pope Stephen rightly ruled that nothing be innovated against tradition.",
+      "Christian piety requires handing on what was received, not innovating."
+    ],
+    "concepts": [
+      "rebaptisatio",
+      "traditio",
+      "Ecclesia Romana",
+      "depositum fidei",
+      "novitas",
+      "antiquitas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1slx0-d1e115",
+        "ho8ccf-a1slx0-d1e169"
+      ]
+    }
+  },
+  "ho8ccf-a1slx0-d1e169": {
+    "summary": "The novel rebaptism of heretics did not lack defenders: as Vincent of Lérins says, it had great wit, eloquence, many supporters, plausibility and texts of divine law, but wrongly understood, and failed only because it was a novelty. So Cyprian erred not for lack of Scripture, which he had in abundance, but because he interpreted it by his own sense, not the Church's; Augustine says we do not accept Cyprian's rebaptism because the Church, for which he shed his blood, did not. Origen and Tertullian likewise, indulging their wit, despising simplicity and tradition, fell into absurdities, teaching us not to believe any one man, however learned, eloquent or holy, against the common sense and consensus of the whole Church, however much he cites Scripture and cries 'the Gospel'. The true Catholic prefers nothing to the faith and firmly holds whatever the Catholic Church has taught universally from antiquity; whatever one man brings that is new, against all, he should take as a trial (Deut 13: a prophet urging 'other gods', i.e. opinions alien to tradition, which heretics worship like idols). So Catholics say no single doctor's opinion is to be followed, even with Scripture alleged, but the Church's judgment; no Catholic ever equated a single doctor's authority with canonical Scripture, but the whole Church's, the word 'Church' signifying a multitude, its truth and Scripture's coming from the same Spirit. With Augustine, only canonical authors are believed never to have erred; others are believed only so far as they prove from Scripture or probable reason, which means reason approved by the whole Church for centuries. A doctor's opinion rejected by the whole Church, like Cyprian's, must be shunned; a private opinion may be doubted and examined; but where all agree across regions and ages (Tertullian and Augustine in Africa, Hilary in Gaul, Ambrose, Leo, Gregory in Italy, Chrysostom, Theophylact, Ephrem, Damascene, Jerome, Basil, Origen, Cyril, Athanasius), as on infant baptism, the sacrifice of the altar, the real presence, invocation of saints, prayer for the dead, fixed fasts, clerical celibacy and monastic vows, that consensus is the voice of God speaking through his members, and whoever contradicts it is a heathen and publican.",
+    "claims": [
+      "Cyprian erred not for lack of Scripture but by interpreting it against the Church's sense.",
+      "No individual, however learned or holy, should be believed against the Church's common consensus.",
+      "The true Catholic holds what the Church has universally taught from antiquity and rejects individual novelties.",
+      "Only canonical Scripture is free from error; individual Fathers are believed insofar as they prove from Scripture or reason approved by the Church.",
+      "The universal consensus of the Fathers across times and places is the voice of God.",
+      "Disputed Catholic practices such as the Mass, real presence, invocation of saints and celibacy rest on such consensus."
+    ],
+    "concepts": [
+      "consensus Patrum",
+      "consensus Ecclesiae",
+      "canon Vincentianus",
+      "novitas",
+      "auctoritas Scripturae canonicae",
+      "auctoritas Patrum",
+      "vox Dei",
+      "traditio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1slx0-d1e129",
+        "ho8ccf-a1slx0-d1e413",
+        "ho8ccf-a1nljv-d1e365"
+      ]
+    }
+  },
+  "ho8ccf-a1slx0-d1e413": {
+    "summary": "This suffices to show that Scripture and the Church have equal authority, since the truth of both is from the Holy Spirit, who governed the scribes when they wrote and governs the Church now, so that she decrees nothing but what has seemed good to the Holy Spirit.",
+    "claims": [
+      "Scripture and the Church have equal authority because both are from the Holy Spirit.",
+      "The Church decrees nothing but what the Holy Spirit approves."
+    ],
+    "concepts": [
+      "auctoritas Ecclesiae",
+      "auctoritas Scripturae",
+      "Spiritus Sanctus",
+      "inspiratio",
+      "infallibilitas Ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1slx0-d1e169",
+        "ho8ccf-a1qpa4-d1e129"
+      ]
+    }
+  }
+}

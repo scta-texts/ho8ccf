@@ -1,0 +1,151 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-30T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "f4c37adcf8762c83aca25683fc48cc2823a74d6c",
+    "generation_method": "hierarchical"
+  },
+  "ho8ccf-a1cmwn": {
+    "summary": "Chapter 2 argues that faith in the mediator has been necessary for salvation to all since the fall. Before sin, belief in God as rewarder sufficed; after it, faith in a redeemer was required. Before Christ, most were saved by implicit faith that God would provide redemption, in the faith of the 'greater' (patriarchs, prophets, priests), who were bound to fuller belief, foreshadowed in the law's sacrifices. After Christ's coming, faith in him became clearer and more necessary, so all must believe explicitly that he has come and hold the christological articles of the Creed, together with belief in Father and Spirit, though the simple are not required to grasp explicitly the distinction of persons and unity of substance.",
+    "claims": [
+      "Faith in a mediator has been necessary for salvation since the fall.",
+      "The required explicitness of faith grew from before the law, to the law, to the Gospel.",
+      "Since Christ, all must believe explicitly in him and the articles of the Creed concerning him.",
+      "The simple need not explicitly grasp Trinitarian distinctions to be saved."
+    ],
+    "concepts": [
+      "fides mediatoris",
+      "fides implicita",
+      "fides explicita",
+      "maiores et minores",
+      "symbolum",
+      "Trinitas",
+      "historia salutis"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "ho8ccf-a1cmwn-d1e104",
+        "ho8ccf-a1cmwn-d1e115",
+        "ho8ccf-a1cmwn-d1e215",
+        "ho8ccf-a1cmwn-d1e285",
+        "ho8ccf-a1cmwn-d1e301"
+      ]
+    }
+  },
+  "ho8ccf-a1cmwn-d1e104": {
+    "summary": "The chapter title transcribed as a paragraph, duplicating the encoded head: 'That faith in the mediator, after the fall of the first man, was and is necessary to all for salvation, and that no one could or can be saved without it.'",
+    "claims": [],
+    "concepts": [
+      "fides mediatoris",
+      "necessitas fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1cmwn-Hd1e101"
+      ]
+    }
+  },
+  "ho8ccf-a1cmwn-d1e115": {
+    "summary": "Our faith, in whose simplicity is God's kingdom, is to believe and confess that there is no other name under heaven by which anyone is saved but Jesus. This faith was not necessary before the fall, since Christ came only to save sinners: sins, not merits, drew him down ('take away the wounds and there is no need of medicine', Augustine). Before the fall it sufficed to believe that God exists and rewards those who seek him; after it, faith in a mediator became necessary, awaited by Adam, his children and the patriarchs and prophets with certain hope of reconciliation and deliverance from the devil. Not all needed to know who the mediator would be (God's Son, an angel or another); it sufficed for salvation to believe generally that God would provide a way of redemption. Only the 'greater' (maiores), the patriarchs, prophets, priests and pontiffs charged with teaching, to whom it was revealed, were bound to believe more explicitly, e.g. the virgin birth, passion, resurrection, ascension and judgment, foreshadowed obscurely before the law and more openly by Moses' sacrifices and ceremonies. The 'lesser' (minores) were saved in the faith of the greater, knowing the mediator more obscurely under a veil; this faith was clearer under the law than before it.",
+    "claims": [
+      "Salvation is through the name of Jesus alone.",
+      "Before the fall belief in God as rewarder sufficed; after it faith in a mediator became necessary.",
+      "Before Christ, implicit belief that God would provide redemption sufficed for most.",
+      "Those charged with teaching were bound to explicit belief about the mediator; the simple were saved in their faith.",
+      "Faith in the mediator grew clearer from before the law to under the law."
+    ],
+    "concepts": [
+      "fides mediatoris",
+      "fides implicita",
+      "fides explicita",
+      "maiores et minores",
+      "status ante lapsum",
+      "Deus remunerator",
+      "praefiguratio",
+      "caeremoniae legis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1b0yl-d1e162",
+        "ho8ccf-a1cmwn-d1e215"
+      ]
+    }
+  },
+  "ho8ccf-a1cmwn-d1e215": {
+    "summary": "Once the acceptable time and the days of salvation came, and the grace of our Saviour appeared, who gave himself to redeem us and purify a people zealous for good works, faith in Christ the mediator, who made peace by the blood of his cross, became both clearer and more necessary: no longer shadowed as under or before the law, nor veiled (the temple veil being torn at his death), but all must believe and confess clearly that Christ, the end of the law unto justice for every believer, has come, to whom all the prophets bear witness that believers receive remission through his name. Abraham saw his day with the eyes of faith, more certain than those of flesh; Moses, David, Isaiah and the Church in the Song of Songs prayed for his coming, i.e. that he who spoke in the fathers and prophets would speak with his own mouth in the flesh.",
+    "claims": [
+      "After Christ's coming, explicit faith in him is required of all.",
+      "The veil of the old law was removed at Christ's death.",
+      "Faith in Christ was the hope of the patriarchs and prophets, who longed for his coming.",
+      "Seeing by faith is more certain than seeing by the eyes of the flesh."
+    ],
+    "concepts": [
+      "fides explicita",
+      "plenitudo temporis",
+      "Christus finis legis",
+      "remissio peccatorum",
+      "velum legis",
+      "certitudo fidei",
+      "exspectatio patrum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1cmwn-d1e115",
+        "ho8ccf-a1cmwn-d1e285"
+      ]
+    }
+  },
+  "ho8ccf-a1cmwn-d1e285": {
+    "summary": "Believing that Christ came is not enough: all the faithful must hold in memory the articles of the Creed concerning him: conceived by the Holy Spirit, born of the Virgin Mary, delivered up for our sins and raised for our justification, ascended, seated at the Father's right hand, coming to judge the living and the dead.",
+    "claims": [
+      "All the faithful must believe explicitly the christological articles of the Creed."
+    ],
+    "concepts": [
+      "fides explicita",
+      "symbolum",
+      "articuli fidei",
+      "incarnatio",
+      "resurrectio",
+      "iudicium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1cmwn-d1e215",
+        "ho8ccf-a1cmwn-d1e301"
+      ]
+    }
+  },
+  "ho8ccf-a1cmwn-d1e301": {
+    "summary": "Since the Virgin's son is also God's Son, one must also believe in the Father almighty, creator of heaven and earth, and in the Holy Spirit by whom he was conceived, so that one God is believed in three persons. But the distinction of persons and unity of substance need not be believed explicitly by all for salvation: if the simpler cannot grasp them, their salvation is not to be doubted on that account.",
+    "claims": [
+      "Belief in Christ entails belief in the Father and the Holy Spirit, one God in three persons.",
+      "Explicit understanding of the distinction of persons and unity of substance is not necessary for the salvation of the simple."
+    ],
+    "concepts": [
+      "Trinitas",
+      "fides explicita",
+      "fides implicita",
+      "rudes",
+      "necessitas medii"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1cmwn-d1e285"
+      ]
+    }
+  }
+}

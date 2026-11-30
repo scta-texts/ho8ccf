@@ -1,0 +1,120 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-30T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "f4c37adcf8762c83aca25683fc48cc2823a74d6c",
+    "generation_method": "hierarchical"
+  },
+  "ho8ccf-a30cmz": {
+    "summary": "Chapter 63 holds that faith differs from hope and charity really, not only in name, and can be separated from them. Paul's 'if I have all faith... but have not charity, I am nothing' separates faith from charity; the Reformers' 'faith of miracles' is unknown to Scripture, which speaks of gifts of healing and tongues. Whatever Chrysostom and Bernard say of a faith of signs, Paul means the most perfect faith, assent to all revealed truth with sure trust (Origen, Basil, Gennadius, Theophylact), and his conclusion that faith, hope and charity are three shows he speaks of the faith that makes Christians. With Augustine, faith can exist without charity but cannot profit. The chapter closely parallels Soto's argument in De natura et gratia II c.7.",
+    "claims": [
+      "Faith, hope and charity are really distinct and separable.",
+      "There is no 'faith of miracles' distinct from Christian faith.",
+      "Faith without charity exists but does not profit."
+    ],
+    "concepts": [
+      "distinctio virtutum theologicarum",
+      "fides informis",
+      "fides miraculorum",
+      "fides perfecta",
+      "caritas"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "ho8ccf-a30cmz-d1e104",
+        "ho8ccf-a30cmz-d1e113",
+        "ho8ccf-a30cmz-d1e144",
+        "ho8ccf-a30cmz-d1e195"
+      ]
+    }
+  },
+  "ho8ccf-a30cmz-d1e104": {
+    "summary": "The chapter title transcribed as a paragraph: 'That faith is distinguished from hope and charity not only in name but by a real difference of nature. Chapter XIII.' The numeral XIII numbers the chapter within the second tome; the encoded head is Caput 63.",
+    "claims": [],
+    "concepts": [
+      "distinctio virtutum theologicarum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a30cmz-Hd1e101"
+      ]
+    }
+  },
+  "ho8ccf-a30cmz-d1e113": {
+    "summary": "Faith, hope and charity are therefore distinct and not so bound together that they cannot be separated; Augustine's Enchiridion teaches they differ not only in name but by a rational difference. Paul is the best witness: 'if I have all faith but have not charity, I am nothing' clearly separates faith from charity. Those who read this as a 'faith of miracles' find no such faith in Scripture, which speaks of the grace of healings and gift of tongues, never a faith of healings or tongues.",
+    "claims": [
+      "Faith, hope and charity are really distinct and separable.",
+      "1 Corinthians 13:2 separates faith from charity.",
+      "Scripture knows no 'faith of miracles' distinct from faith."
+    ],
+    "concepts": [
+      "distinctio virtutum theologicarum",
+      "separabilitas virtutum",
+      "fides informis",
+      "fides miraculorum",
+      "gratia gratis data"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a2zlo8-d1e242",
+        "ho8ccf-a30cmz-d1e144",
+        "dds8ng-a2mso0-d1e1038"
+      ]
+    }
+  },
+  "ho8ccf-a30cmz-d1e144": {
+    "summary": "Hosius will not quarrel over the word, knowing Chrysostom and later Bernard mention a faith of signs and miracles. But the faith Paul means is surely the most perfect: that by which we assent to everything handed down as necessary for salvation and conceive sure trust in God's mercy and promises, and are so borne toward God that signs and miracles follow. Origen, Basil, Gennadius and Theophylact interpret Paul as speaking of perfect, solid and entire faith able to move mountains, the faith of which Christ said 'if you have faith and do not doubt... it will be done', compared to a mustard seed for its strength, not its smallness. So Paul speaks of true, firm, unwavering faith that not only believes what God has revealed but trusts he will freely grant what is asked.",
+    "claims": [
+      "The faith of 1 Corinthians 13:2 is the most perfect faith, not a separate kind.",
+      "Such faith includes assent to all revealed truths and trust in God's promises.",
+      "The Fathers read the mountain-moving faith as perfect, entire faith.",
+      "The mustard seed signifies faith's strength, not its smallness."
+    ],
+    "concepts": [
+      "fides perfecta",
+      "fides miraculorum",
+      "fiducia",
+      "assensus",
+      "auctoritas Patrum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a30cmz-d1e113",
+        "ho8ccf-a30cmz-d1e195"
+      ]
+    }
+  },
+  "ho8ccf-a30cmz-d1e195": {
+    "summary": "Why dispute which faith Paul means, when at the end of the chapter he teaches that faith, hope and charity are three distinct things and charity the greatest? He clearly speaks of the charisms and of the faith by which we are Christians, which, if alone and without charity, its life, can bear no fruit. Rejecting the Reformers' inventions, we say with Augustine that faith can exist without charity but cannot profit.",
+    "claims": [
+      "In 1 Corinthians 13 Paul speaks of the faith by which we are Christians.",
+      "Faith without charity bears no fruit.",
+      "Faith can exist without charity but cannot profit without it."
+    ],
+    "concepts": [
+      "fides informis",
+      "virtutes theologicae",
+      "caritas vita fidei",
+      "fides christiana"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a30cmz-d1e144",
+        "ho8ccf-a320pa-d1e113",
+        "dds8ng-a2mso0-d1e1122"
+      ]
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-30T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "f4c37adcf8762c83aca25683fc48cc2823a74d6c",
+    "generation_method": "hierarchical"
+  },
+  "ho8ccf-a320pa": {
+    "summary": "Chapter 64 argues that faith profits only when hope and charity are joined to it. Hope must rest wholly on God through Christ's passion, yet hope is vain without works of charity, contrition and fruits of penance. Christ is lawgiver as well as redeemer, the cause of salvation to those who obey him, so the Gospel is not an unconditional promise of eternal life but requires keeping the commandments. As Christ entered glory through suffering, so must we, by struggle against flesh, devil and world; with Bernard, Ambrose, Jerome, Basil and Augustine, Hosius insists that God, just as well as merciful, crowns only those who labour and fight.",
+    "claims": [
+      "Faith profits only with hope and charity.",
+      "Hope without works of charity and penance is vain.",
+      "Christ is lawgiver as well as redeemer, and salvation is promised to those who obey.",
+      "Eternal life is reached through labour and struggle, as Christ's glory came through suffering."
+    ],
+    "concepts": [
+      "fides",
+      "spes",
+      "caritas",
+      "Christus legislator",
+      "promissio conditionata",
+      "poenitentia",
+      "labor",
+      "retributio secundum opera"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "ho8ccf-a320pa-d1e104",
+        "ho8ccf-a320pa-d1e113",
+        "ho8ccf-a320pa-d1e273",
+        "ho8ccf-a320pa-d1e342"
+      ]
+    }
+  },
+  "ho8ccf-a320pa-d1e104": {
+    "summary": "The chapter title transcribed as a paragraph: 'That for faith to profit, hope and charity must be joined to it. Chapter XIIII.' The numeral XIIII numbers the chapter within the second tome; the encoded head is Caput 64.",
+    "claims": [],
+    "concepts": [
+      "fides",
+      "spes",
+      "caritas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a320pa-Hd1e101"
+      ]
+    }
+  },
+  "ho8ccf-a320pa-d1e113": {
+    "summary": "For faith to profit, hope must be joined to it, hope that trusts not in ourselves but wholly in God, through whose Son's bitter passion and death we have obtained remission. We must flee to Christ's passion, prow and stern of our salvation, and pray at the throne of grace for remission, reconciliation and eternal inheritance. Yet hope too is vain without works of charity: one believes in vain that his sins are forgiven for Christ's sake unless he grieves for them, detests them and does worthy fruits of penance; hoping and doing good, or at least great effort to live well, must go together ('hope in the Lord and do good', Ps 36; 'offer the sacrifice of justice and hope in the Lord', Ps 4). If, professing only belief and hope, we neglect works of charity, the way to life is closed, since to enter we are commanded to keep the commandments. Christ was given not only as redeemer to trust but as lawgiver to obey: Isaiah's 'the law shall go forth from Sion' refers to the Gospel law (as the De cognitione Dei ascribed to Gregory explains), and Isaiah, Jeremiah, James and Cyril call Christ lawgiver and judge. Christ became the cause of salvation 'to all who obey him' (Heb 5:9), not to all who merely believe; the disobedient will suffer eternal punishment. So it is an error to think the Gospel a bare and absolute promise of eternal life without the condition of keeping the commandments; Paul and Christ ('if you would enter life, keep the commandments') teach otherwise.",
+    "claims": [
+      "Faith profits only when joined with hope placed wholly in God through Christ's passion.",
+      "Hope is vain without works of charity, contrition and fruits of penance.",
+      "Christ is lawgiver to be obeyed as well as redeemer to be trusted.",
+      "Christ is the cause of salvation to those who obey him, not to those who only believe.",
+      "The Gospel is not an unconditional promise of eternal life apart from keeping the commandments."
+    ],
+    "concepts": [
+      "spes",
+      "caritas",
+      "poenitentia",
+      "Christus legislator",
+      "lex evangelica",
+      "obedientia",
+      "promissio conditionata",
+      "passio Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a30cmz-d1e195",
+        "ho8ccf-a320pa-d1e273",
+        "dds8ng-a3epnd-d1e415"
+      ]
+    }
+  },
+  "ho8ccf-a320pa-d1e273": {
+    "summary": "If Christ had to suffer to enter his own glory, much more must we to enter a glory not ours, supernatural, undeserved and far beyond our merits. A man of singular piety, called merely an 'idiota', in rules for Christian life says it is foolish to think one reaches heaven except by fighting the flesh, the devil and the world, since Christ our head ascended only by the cross and the servant is not better than his lord. Bernard: it is perverse to seek glory before exercising virtue or to want the crown without lawful struggle; the foolish virgins rise in vain with empty lamps lacking the oil of virtue; glory without virtue comes undeserved and is grasped dangerously; virtue is the step and mother of glory, and to virtue alone is glory justly due.",
+    "claims": [
+      "We must suffer to enter glory, as Christ did.",
+      "Heaven is reached only by struggle against flesh, devil and world.",
+      "Glory is due to virtue and cannot rightly be sought without it."
+    ],
+    "concepts": [
+      "passio",
+      "gloria",
+      "virtus",
+      "pugna spiritualis",
+      "meritum",
+      "imitatio Christi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a320pa-d1e113",
+        "ho8ccf-a320pa-d1e342"
+      ]
+    }
+  },
+  "ho8ccf-a320pa-d1e342": {
+    "summary": "Ambrose: the heavenly court does not receive those softened by bodily care and luxury, since it is ascended by the hard steps of laborious virtue. Jerome to Julian: it is difficult, indeed impossible, to enjoy present and future goods and pass from delights to delights. Basil: how can those who live for pleasure promise themselves eternal life and angelic joys? Who would crown the athlete who never fought, or give spoils to soldiers who never appeared in battle? God is good but also just, rendering according to deeds, merciful but also judge (Ps 100 'mercy and judgment'). Augustine: life is fragile; Christ came to suffer and be glorified; if you did not get your money without labour, why do you want eternal life without labour?",
+    "claims": [
+      "Eternal life is not attained through a life of pleasure.",
+      "God is just as well as merciful and rewards according to deeds.",
+      "Eternal life requires labour, as Christ's suffering preceded his glory."
+    ],
+    "concepts": [
+      "labor",
+      "virtus",
+      "iustitia Dei",
+      "misericordia et iudicium",
+      "retributio secundum opera",
+      "vita aeterna"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a320pa-d1e273"
+      ]
+    }
+  }
+}

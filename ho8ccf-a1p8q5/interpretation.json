@@ -1,0 +1,129 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-30T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "f4c37adcf8762c83aca25683fc48cc2823a74d6c",
+    "generation_method": "hierarchical"
+  },
+  "ho8ccf-a1p8q5": {
+    "summary": "Chapter 15 addresses whether Scripture or the Church is more to be believed, calling the question idle since the Holy Spirit speaks through both. Against the Reformers, Hosius argues that the Church is prior to Scripture: she has existed since Adam wherever there was faith in the mediator, Scripture began only with Moses, Christ commanded preaching rather than writing, and the Gospel was preached for years before Matthew, Mark (from Peter), Luke (from Paul) and John wrote. Though the Church now also draws authority from Scripture's testimony to her, Scripture's authority depends on the Church: only her tradition establishes the authorship and canon of the Gospels (Augustine's 'I would not believe the Gospel...'), so weakening the Church weakens Scripture. Gerson is cited for the priority of the primitive Church's authority and the infallibility of the whole Church; the chapter's text breaks off mid-quotation.",
+    "claims": [
+      "The Holy Spirit is the source of both Scripture's and the Church's authority.",
+      "The Church and its oral tradition preceded Scripture.",
+      "The canon and authorship of Scripture are known only through the Church.",
+      "Undermining the Church's authority undermines Scripture's."
+    ],
+    "concepts": [
+      "Scriptura et Ecclesia",
+      "auctoritas Ecclesiae",
+      "prioritas Ecclesiae",
+      "canon Scripturae",
+      "traditio",
+      "infallibilitas Ecclesiae"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "ho8ccf-a1p8q5-d1e104",
+        "ho8ccf-a1p8q5-d1e113",
+        "ho8ccf-a1p8q5-d1e238",
+        "ho8ccf-a1p8q5-d1e338"
+      ]
+    }
+  },
+  "ho8ccf-a1p8q5-d1e104": {
+    "summary": "The chapter title transcribed as a paragraph, duplicating the encoded head: 'Chapter 15. Whether the testimony of Scripture or of the Church is rather to be believed.'",
+    "claims": [],
+    "concepts": [
+      "Scriptura et Ecclesia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1p8q5-Hd1e101"
+      ]
+    }
+  },
+  "ho8ccf-a1p8q5-d1e113": {
+    "summary": "To the objection that giving the Church so much authority diminishes God's word, Hosius calls the current dispute whether Scripture or the Church is more to be believed useless: it amounts to asking whether to believe the Holy Spirit speaking through the Church's mouth or the same Spirit speaking in Scripture through his scribes the prophets and apostles. All truth is from the Spirit, and the Church, pillar of truth, has her truth from him as Scripture does. Yet the Church's authority is prior to Scripture's: the Church's nature and authority were known long before 'tell the Church' was written, and she was believed without any Scripture. Wherever there was faith in the mediator there was the Church, from Adam, Abel, Seth, Enoch and the patriarchs, one and the same in continuous succession to the end of the world; Scripture came much later, none existing before Moses, some 2373 years after creation. The Church also preceded the New Testament writings: the old law was written on stone, the new written by Christ in hearts (Jer 31). Christ wrote nothing and commanded the apostles not to write but to teach and preach; 'Gospel' itself means a message handed on, not a writing, and it was preached for eight years after the Ascension before Matthew wrote, followed by Mark and Luke, of whom... (the sentence continues in the next paragraph).",
+    "claims": [
+      "Asking whether Scripture or the Church is more to be believed is idle, since the Holy Spirit speaks through both.",
+      "The Church's authority is prior to Scripture's in time.",
+      "The Church has existed continuously since Adam wherever there was faith in the mediator.",
+      "Christ commanded preaching, not writing, and the Gospel was preached before it was written."
+    ],
+    "concepts": [
+      "Scriptura et Ecclesia",
+      "auctoritas Ecclesiae",
+      "prioritas Ecclesiae",
+      "Spiritus Sanctus",
+      "traditio",
+      "Evangelium praedicatum",
+      "successio",
+      "lex in cordibus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1nljv-d1e365",
+        "ho8ccf-a1p8q5-d1e238"
+      ]
+    }
+  },
+  "ho8ccf-a1p8q5-d1e238": {
+    "summary": "Continuing mid-sentence from the previous paragraph: neither Mark nor Luke saw Christ; Mark wrote what Peter preached orally, Luke from Paul's mouth, and John preached for sixty-five years after Christ's death without writing until Domitian (Augustine). So the Church, her tradition and the Gospel are prior to Scripture; when Christ said his deeds would be told wherever the Gospel was preached, no evangelist had thought of writing, yet the Church then had authority from the living, preached Gospel. Hosius grants that the Church since Scripture has her authority from it, since Scripture teaches that she is taught by the Spirit, is pillar and ground of truth, that the gates of hell will not prevail and that whoever does not hear her is a heathen. But those who would lower the Church's authority undermine Scripture's: they can know that a Gospel is Matthew's, Mark's, Luke's or John's only from the Church's testimony; Scripture does not prove that there are four true Gospels, only the Church's tradition does, hence Augustine's 'I would not believe the Gospel unless the authority of the Church moved me'. The Church teaches us to discern canonical from non-canonical: Mark did not see Christ and Nicodemus did, yet on the Church's authority we receive Mark and reject the Gospel of Nicodemus.",
+    "claims": [
+      "The Church and oral tradition preceded the written Gospels.",
+      "After Scripture was written, the Church also derives authority from Scripture's testimony to her.",
+      "The authorship and canonicity of the Gospels are known only through the Church's testimony.",
+      "Weakening the Church's authority weakens Scripture's.",
+      "The canon is determined by Church tradition, not by Scripture itself or by apostolic eyewitness."
+    ],
+    "concepts": [
+      "canon Scripturae",
+      "auctoritas Ecclesiae",
+      "traditio",
+      "Evangelium praedicatum",
+      "testimonium Ecclesiae",
+      "apocrypha"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1p8q5-d1e113",
+        "ho8ccf-a1p8q5-d1e338",
+        "ho8ccf-a1qpa4-d1e129"
+      ]
+    }
+  },
+  "ho8ccf-a1p8q5-d1e338": {
+    "summary": "Lowering the Church's authority thus obscures the majesty of the divine oracles and strips them of authority. Hosius cites Gerson's De examinatione doctrinarum: at the beginning of the militant Church, composed of the apostles and their immediate successors newly and certainly taught by Christ, its authority was to be believed on many unwritten things more than any Gospel before the Church received and authorized it; but after the Church approved the four Gospels, the Gospel is to be believed more than any other human authority, not more than the whole Church, since that is the authority of God and the Gospel and cannot err in faith. The quotation breaks off mid-sentence ('lege stante').",
+    "claims": [
+      "Diminishing the Church's authority diminishes that of Scripture.",
+      "In the primitive Church, the Church's authority on unwritten matters exceeded that of any Gospel not yet received by it.",
+      "Once authorized by the Church, the Gospel outweighs any human authority.",
+      "The whole Church's authority is God's authority and cannot err in faith."
+    ],
+    "concepts": [
+      "auctoritas Ecclesiae",
+      "canon Scripturae",
+      "traditio non scripta",
+      "infallibilitas Ecclesiae",
+      "Gerson"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1p8q5-d1e238",
+        "ho8ccf-a1qpa4-d1e115"
+      ]
+    }
+  }
+}

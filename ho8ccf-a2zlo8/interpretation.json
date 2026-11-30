@@ -1,0 +1,149 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-30T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "f4c37adcf8762c83aca25683fc48cc2823a74d6c",
+    "generation_method": "hierarchical"
+  },
+  "ho8ccf-a2zlo8": {
+    "summary": "Chapter 62 holds that faith is not lost by every mortal sin, against the Reformers' claim that sin destroys faith or that faith without charity is not true faith. Scripture shows believers who sin and are condemned (workers of iniquity who prophesied in Christ's name, the servant who knew his master's will), and the last judgment, which concerns believers, is according to works. Charity alone is inseparable from grace; faith and hope survive its loss as unformed habits, as chastity survives theft, and only heresy or apostasy, even in one article, destroys faith. David kept faith after adultery and murder. James calls such faith dead as a body without soul, but it keeps its full essence, assent to all God has revealed. The arguments closely parallel Soto's De natura et gratia II c.7.",
+    "claims": [
+      "Mortal sin does not destroy faith; only heresy and apostasy do.",
+      "Faith without charity is true but dead faith.",
+      "The last judgment of believers is according to works.",
+      "Charity, not faith, is inseparable from grace."
+    ],
+    "concepts": [
+      "fides informis",
+      "fides mortua",
+      "peccatum mortale",
+      "haeresis",
+      "caritas anima fidei",
+      "iudicium finale"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "ho8ccf-a2zlo8-d1e104",
+        "ho8ccf-a2zlo8-d1e113",
+        "ho8ccf-a2zlo8-d1e228",
+        "ho8ccf-a2zlo8-d1e242",
+        "ho8ccf-a2zlo8-d1e349"
+      ]
+    }
+  },
+  "ho8ccf-a2zlo8-d1e104": {
+    "summary": "The chapter title transcribed as a paragraph, duplicating the encoded head: 'Chapter 62. That faith is not lost by every mortal sin.'",
+    "claims": [],
+    "concepts": [
+      "fides informis",
+      "peccatum mortale"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a2zlo8-Hd1e101"
+      ]
+    }
+  },
+  "ho8ccf-a2zlo8-d1e113": {
+    "summary": "To escape, the Reformers deny that such sins can coexist with faith, which they say every mortal sin destroys. Hosius asks then why Christ calls workers of iniquity those who prophesied, cast out demons and did mighty works in his name, impossible without faith; why he compares to a fool one who hears and does not do, since faith comes by hearing; why Scripture says many rulers believed in Christ but loved men's glory more; why the servant who knew his master's will and did not do it is beaten; and why James says it is sin for one who knows good and does not do it. To know the Lord's will is to believe the Holy Spirit teaching through prophets, apostles and evangelists, and yet Scripture says there is sin with this faith when what is believed is not done. So it is false that faith is lost by sin, or is not true faith if it remains, or that one with faith without charity is not a Christian, or that only unbelief is sin and only faith justice. If so, what would the last judgment be? Not of unbelievers, who 'are judged already', but of the faithful, whom the judge will send to eternal fire not for not believing but for neglecting works of piety. Scripture is full of judgment according to works (Ecclus 16, Ps 61, Rom 2, 2 Cor 5 'according to what he has done, not believed', Apoc 22, John 5), and these are the works of believers.",
+    "claims": [
+      "Scripture shows believers who sin and are condemned, so faith coexists with mortal sin.",
+      "It is false that faith is lost by every sin or that faith without charity is not true faith.",
+      "It is false that unbelief is the only sin and faith the only justice.",
+      "The last judgment concerns believers and is according to works, not faith."
+    ],
+    "concepts": [
+      "fides informis",
+      "peccatum mortale",
+      "iudicium finale",
+      "retributio secundum opera",
+      "incredulitas",
+      "christianus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a2ykfk-d1e417",
+        "ho8ccf-a2zlo8-d1e228",
+        "dds8ng-a2mso0-d1e1201"
+      ]
+    }
+  },
+  "ho8ccf-a2zlo8-d1e228": {
+    "summary": "So faith and hope are of one kind, charity, through which faith works, of another: charity is the inseparable companion of grace and never deserts it, as Wisdom says ('I love those who love me') and Christ ('whoever loves me will be loved by my Father').",
+    "claims": [
+      "Charity is inseparable from grace, unlike faith and hope."
+    ],
+    "concepts": [
+      "caritas",
+      "gratia",
+      "fides",
+      "spes",
+      "distinctio virtutum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a2zlo8-d1e113",
+        "ho8ccf-a2zlo8-d1e242"
+      ]
+    }
+  },
+  "ho8ccf-a2zlo8-d1e242": {
+    "summary": "As sin and grace conflict, so do sin and charity; but faith and hope can exist in those not in God's grace. As a thief excludes charity, which does not covet others' goods, while keeping the habit of chastity, so he can keep the habits of faith and hope after losing charity, though without charity, their life, they bring no fruit. Only heresy or apostasy expels the habit of faith, so that one who dissents in a single article from the sense and consensus of the Catholic Church may rightly be said to have lost it. So there is true faith in those bound by grave sins if they believe the articles, especially the holy Catholic Church. David, after adultery and murder, did not lose faith at once, whether in revealed truths or in trust that God would be propitious through Christ (which belongs more to hope): unless he had believed God a severe avenger he would not have grieved so; unless he had trusted in God's mercy he would not have turned to ashes, tears and fasting. Some hold Peter kept faith in Christ even while denying him. So mortal sin does not exclude true faith, though living faith cannot coexist with it; nor is dead faith untrue because James calls it dead. James says not 'as a man' but 'as the body without the spirit is dead, so faith without works is dead': man dies when the spirit is gone and faith when charity is gone, through which God our life dwells in us; faith is as the body, charity as the soul, charity being the soul of faith. (The phrase 'qui ipse Deus verum fides habet se' appears garbled in transcription.)",
+    "claims": [
+      "Faith and hope can exist without grace and charity.",
+      "As other virtues survive loss of charity, so do the habits of faith and hope, though fruitless.",
+      "Only heresy or apostasy destroys the habit of faith, even dissent in a single article.",
+      "Grave sinners like David keep true faith.",
+      "Dead faith is true faith, related to charity as body to soul."
+    ],
+    "concepts": [
+      "fides informis",
+      "fides mortua",
+      "haeresis",
+      "apostasia",
+      "caritas anima fidei",
+      "habitus fidei",
+      "fiducia",
+      "spes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a2zlo8-d1e228",
+        "ho8ccf-a2zlo8-d1e349",
+        "dds8ng-a2mso0-d1e1234",
+        "dds8ng-a2mso0-d1e1266"
+      ]
+    }
+  },
+  "ho8ccf-a2zlo8-d1e349": {
+    "summary": "So as the body remains a true body when the soul leaves, lacking nothing of the essence and property of body, so when charity is lost true faith remains, lacking nothing of the nature, substance and property of faith, namely assent to God's words and all he has revealed.",
+    "claims": [
+      "Faith without charity retains the full essence of faith, assent to all God has revealed."
+    ],
+    "concepts": [
+      "fides mortua",
+      "essentia fidei",
+      "assensus",
+      "caritas anima fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a2zlo8-d1e242"
+      ]
+    }
+  }
+}

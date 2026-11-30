@@ -1,0 +1,163 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-30T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "f4c37adcf8762c83aca25683fc48cc2823a74d6c",
+    "generation_method": "hierarchical"
+  },
+  "ho8ccf-a1nljv": {
+    "summary": "Chapter 14 expounds 'I believe the holy Catholic Church' as the article that implicitly contains everything necessary for salvation. To believe it is to hold that there is no salvation outside the Church, that all the canonical Scriptures she receives are true, and that, governed by the Holy Spirit, she cannot err; the believer therefore obeys her as mother. For the simple, believing Christ crucified and the Church may suffice, since piety outweighs learning (Tertullian, Irenaeus, Augustine, Gerson), and those not charged with teaching may hold the rest implicitly. This article separates Catholics from heretics, who historically accepted the Creed and Scripture but not the Church. Hence private interpretation is excluded: the Church's spirit cannot deceive, and the dispute with the Reformers concerns the sense, not the text, of Scripture. Private judgment must yield to the universal consensus and the councils, since the Reformers' view would mean the whole Church fell into idolatry and Christ died in vain. The final paragraph ends mid-sentence.",
+    "claims": [
+      "Belief in the Church implicitly contains all that must be believed for salvation.",
+      "The Church, governed by the Holy Spirit, cannot err.",
+      "Heresy consists chiefly in refusing to believe the Church.",
+      "Scripture must be interpreted by the Church, not by private spirit.",
+      "The Church cannot have fallen into universal error or idolatry."
+    ],
+    "concepts": [
+      "articulus de Ecclesia",
+      "fides implicita",
+      "infallibilitas Ecclesiae",
+      "spiritus privatus",
+      "interpretatio Scripturae",
+      "consensus Ecclesiae",
+      "haeresis"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "ho8ccf-a1nljv-d1e104",
+        "ho8ccf-a1nljv-d1e113",
+        "ho8ccf-a1nljv-d1e150",
+        "ho8ccf-a1nljv-d1e300",
+        "ho8ccf-a1nljv-d1e365"
+      ]
+    }
+  },
+  "ho8ccf-a1nljv-d1e104": {
+    "summary": "The chapter title transcribed as a paragraph, duplicating the encoded head: 'Chapter 14. What is the force of this article, I believe the holy Catholic Church.'",
+    "claims": [],
+    "concepts": [
+      "articulus de Ecclesia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1nljv-Hd1e101"
+      ]
+    }
+  },
+  "ho8ccf-a1nljv-d1e113": {
+    "summary": "Is believing the articles about the Trinity and Christ enough, or must more be believed for salvation? Hosius answers that one article of the Creed is especially necessary, and whoever believes it already believes everything necessary for salvation: 'I believe the holy Catholic Church', the house built of our souls (Chrysostom). Whoever believes it holds not merely that the Church exists, which heretics and schismatics also believe, but that outside it, as outside Noah's ark, there is no salvation; that all contained in the canonical Scriptures she receives is true; that she was gathered by the Holy Spirit and is preserved and governed by him; and that, so led, she cannot err.",
+    "claims": [
+      "Belief in the holy Catholic Church implicitly contains all that is necessary for salvation.",
+      "To believe the Church is to believe there is no salvation outside it.",
+      "Believing the Church includes believing all the canonical Scriptures she receives.",
+      "The Church is gathered and governed by the Holy Spirit and cannot err."
+    ],
+    "concepts": [
+      "articulus de Ecclesia",
+      "fides implicita",
+      "extra Ecclesiam nulla salus",
+      "canon Scripturae",
+      "Spiritus Sanctus",
+      "infallibilitas Ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1cmwn-d1e301",
+        "ho8ccf-a1nljv-d1e150"
+      ]
+    }
+  },
+  "ho8ccf-a1nljv-d1e150": {
+    "summary": "So the believer reveres this most holy mother, entrusts himself to her, believes and hears her, honours her next to God, and without doubt holds what she teaches on divine matters, does what she commands and avoids what she forbids. The article is so powerful that a slow-witted person who professes with Paul to know Christ crucified and to believe the holy Catholic Church may be saved by that alone, since piety, not learning, brings one near the kingdom. Hosius gathers witnesses against curiosity and for simple faith: Tertullian ('to know nothing beyond the rule is to know all'; 'your faith saved you, not skill in the Scriptures'), Clement of Alexandria, Hilary, Irenaeus (better to believe knowing nothing than to fall into impiety by subtle questions; a religious simpleton is worth more than an impudent sophist), Hugh of St Victor, Gerson (we will be asked about our affection for God, not the sharpness of our intellect), and Augustine (faithful ignorance is better than rash knowledge; the unlearned rise and seize heaven). So it suffices for one of the 'lesser' (not charged with teaching), having believed what the Creed expressly says of Father, Son and Spirit, to profess that for the rest he believes what the holy Catholic Church believes, even without explicit faith in it. This article chiefly distinguishes Catholics from heretics and schismatics: Novatians, Pelagians, Donatists and others believed the Creed and the canonical Scriptures and had no dispute about Scripture with Catholics; their sects arose because they did not believe the holy Catholic Church.",
+    "claims": [
+      "The believer owes the Church reverence and unhesitating obedience in doctrine and practice.",
+      "For the simple, belief in Christ crucified and in the Church may suffice for salvation.",
+      "Piety and love count for more than learning before God.",
+      "Those not charged with teaching may hold the rest of the faith implicitly by believing what the Church believes.",
+      "Heretics are distinguished from Catholics chiefly by not believing the Church, not by rejecting Scripture."
+    ],
+    "concepts": [
+      "fides implicita",
+      "Ecclesia mater",
+      "obedientia",
+      "simplicitas fidei",
+      "pietas",
+      "maiores et minores",
+      "haeresis",
+      "schisma"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1nljv-d1e113",
+        "ho8ccf-a1cmwn-d1e115",
+        "ho8ccf-a1nljv-d1e300"
+      ]
+    }
+  },
+  "ho8ccf-a1nljv-d1e300": {
+    "summary": "If the holy Catholic Church were believed, none would leave her or presume to interpret Scripture by his own private spirit rather than hers. We must hold to her firmly and think it wicked to doubt what all Christians have unanimously observed since the apostles, even if Satan, transforming himself into an angel of light and wearing sheep's clothing, should say 'it is written' a thousand times through his members. The Church is never without the teaching of the Holy Spirit, whom Christ promised to teach her all truth and remain with her for ever; one's private spirit can deceive ('woe to foolish prophets who follow their own spirit', Ezek 13), the Church's spirit never. So we must obey her definitions and interpret Scripture by her, not our private spirit. Catholics, who like Cyprian can say that the heretics left them, not they the heretics, have no dispute with the innovators about Scripture but about its understanding: as Hilary says, heresy lies in the sense, not the words; as Jerome says, Scripture consists not in reading but understanding, not in the surface but the marrow.",
+    "claims": [
+      "Belief in the Church excludes private interpretation of Scripture.",
+      "What has been unanimously held since the apostles must not be doubted.",
+      "The Holy Spirit always teaches the Church, so her spirit cannot deceive, whereas private spirit can.",
+      "Scripture must be interpreted according to the Church's definitions.",
+      "The dispute with the Reformers concerns the sense of Scripture, not its text."
+    ],
+    "concepts": [
+      "spiritus privatus",
+      "interpretatio Scripturae",
+      "consensus universalis",
+      "Spiritus Sanctus",
+      "infallibilitas Ecclesiae",
+      "haeresis",
+      "sensus Scripturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1nljv-d1e150",
+        "ho8ccf-a1nljv-d1e365",
+        "ho8ccf-a1s587"
+      ]
+    }
+  },
+  "ho8ccf-a1nljv-d1e365": {
+    "summary": "It is not right for anyone to set his private judgment above the sense and consensus of the whole Church or to call in question what ecumenical councils have rightly established. We must remain in what we have learned from the Church, pillar and ground of truth, not tossed by every wind of doctrine, guarding the deposit and avoiding profane novelties contrary to the universality, antiquity and consensus of the Catholic Church (Vincentian criteria). Accepting them would mean that the faith of the Fathers was violated and that all the faithful of every age, saints, virgins, clergy, confessors, martyrs, cities, kingdoms and nations incorporated into Christ were ignorant, erred, blasphemed and worshipped idols, which would empty Christ's cross: if Christ gave himself for the Church and did not sanctify her or cleanse her from idolatry, he died in vain. Christ promised to be with his Church to the end and to send the Spirit of truth to abide for ever; Christ the head has not abandoned his body, nor will the Spirit fail to govern her so that she cannot fall into error. The paragraph ends mid-sentence with a comma; the transcription of the chapter appears to stop short.",
+    "claims": [
+      "Private judgment must not be preferred to the consensus of the Church or the decrees of ecumenical councils.",
+      "Doctrinal novelties contrary to universality, antiquity and consensus must be rejected.",
+      "The Reformers' position implies that the whole Church erred and practised idolatry for centuries.",
+      "That implication would make Christ's death for the Church vain.",
+      "Christ and the Spirit preserve the Church from falling into error."
+    ],
+    "concepts": [
+      "consensus Ecclesiae",
+      "concilia oecumenica",
+      "depositum fidei",
+      "novitates",
+      "universitas antiquitas consensio",
+      "indefectibilitas Ecclesiae",
+      "idololatria"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ho8ccf-a1nljv-d1e300",
+        "ho8ccf-a1p8q5-d1e113"
+      ]
+    }
+  }
+}
